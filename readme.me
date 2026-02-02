@@ -1,0 +1,139 @@
+# 🔌 Power Cut Prediction System
+
+## 👨‍🎓 Developed By
+- **Name:** Gajjar Ansh  
+- **Course:** Diploma Engineering  
+- **Branch:** Computer / IT  
+- **Project Type:** Machine Learning Mini Project  
+
+---
+
+## 📌 પ્રોજેક્ટ વિશે
+આ પ્રોજેક્ટમાં **Machine Learning (Logistic Regression)** નો ઉપયોગ કરીને  
+**પાવર કટ થવાની શક્યતા (Probability)** ની આગાહી કરવામાં આવે છે.
+
+આ પ્રોજેક્ટ **Diploma Engineering** ના વિદ્યાર્થીઓ માટે બનાવવામાં આવ્યો છે  
+અને **GTU / Board Viva માટે સંપૂર્ણ રીતે યોગ્ય** છે.
+
+---
+
+## 🎯 પ્રોજેક્ટનો હેતુ (Objective)
+વિસ્તાર, સમય, લોડ લેવલ, મેન્ટેનન્સ, તાપમાન અને અગાઉના પાવર કટના આધાર પર  
+પાવર કટ થવાની શક્યતા જાણવી.
+
+સરળ શબ્દોમાં:
+> “ક્યાં અને ક્યારે પાવર કટ થવાનો જોખમ વધારે છે તે સમજવું.”
+
+---
+
+## 🧠 Machine Learning નો પ્રકાર
+- **Supervised Learning**
+- કારણ કે Output પહેલેથી જ આપવામાં આવેલ છે:
+  - `PowerCut = 0` → પાવર કટ નહીં  
+  - `PowerCut = 1` → પાવર કટ થશે  
+
+**Viva line:**  
+> “Sir, this is a supervised learning project because output is already known.”
+
+---
+
+## 📊 વપરાયેલ Algorithm
+- **Logistic Regression**
+- Binary Classification (Yes / No) માટે યોગ્ય
+
+**Gujarati explanation:**  
+> “Logistic Regression power cut થશે કે નહીં તે જાણવા માટે યોગ્ય algorithm છે.”
+
+---
+
+## 📁 ડેટા સોર્સ (Excel Sheet)
+ડેટા **Excel ફાઈલ (`power_cut_data.xlsx`)** માં રાખવામાં આવ્યો છે.
+
+### Excel માં Columns:
+- **Date** → તારીખ  
+- **Area** → વિસ્તાર (Panchwati, Ambika, Kalol)  
+- **Timeslot** → સમય (Morning, Afternoon, Evening, Night)  
+- **LodeLavel** → લોડ લેવલ (Low / Medium / High)  
+- **Maintainance** → મેન્ટેનન્સ (Yes / No)  
+- **Temperature** → તાપમાન  
+- **PastOutagesHours** → અગાઉ કેટલો સમય પાવર ગયો  
+- **PowerCut** → Output (0 = નહીં, 1 = હા)
+
+---
+
+## ⚙️ વપરાયેલ Tools અને Libraries
+- **Python 3.12**
+- **Pandas** → Data વાંચવા અને process કરવા  
+- **Scikit-learn** → Machine Learning model માટે  
+- **Matplotlib** → Graph બનાવવા માટે  
+- **OpenPyXL** → Excel file વાંચવા માટે  
+
+---
+
+## 🧾 Data Preprocessing (ડેટા તૈયાર કરવું)
+- Excel માં જો કોઈ value ખાલી (NaN) હોય તો:
+  - Average value થી ભરવામાં આવે છે  
+- Text data (Area, Timeslot વગેરે) ને:
+  - **LabelEncoder** વડે number માં convert કરવામાં આવે છે  
+
+આથી program error વગર ચાલે છે.
+
+---
+
+## 🔁 Model Training અને Testing
+- **70% data** → Training (Model ને શીખવવા)  
+- **30% data** → Testing (Model ને ચકાસવા)
+
+Model **Logistic Regression** વડે train કરવામાં આવે છે.
+
+---
+
+## 📈 Result અને Accuracy
+- Model Accuracy ≈ **99%**
+- એટલે model લગભગ 100 માંથી 99 વખત સાચું prediction કરે છે.
+
+જો accuracy વધારે કેમ?
+> “Data clean અને recent હોવાથી accuracy વધારે છે.”
+
+---
+
+## 📊 Graph Explanation
+- 🟢 **Green bar** → Low Risk (પાવર કટ થવાની ઓછી શક્યતા)  
+- 🔴 **Red bar** → High Risk (પાવર કટ થવાની વધુ શક્યતા)  
+- ─── **0.5 Line** → Threshold line  
+
+**Viva line:**  
+> “Green bar ઓછી શક્યતા બતાવે છે અને Red bar વધુ શક્યતા બતાવે છે.”
+
+---
+
+## ▶️ Project ચલાવવાની રીત (How to Run)
+1. Project folder માં નીચેની ફાઈલો હોવી જોઈએ:
+   - `power_cut_prediction.py`
+   - `power_cut_data.xlsx`
+
+2. Terminal / Command Prompt ખોલો અને run કરો:
+
+3. Output માં Accuracy print થશે  
+4. Graph window open થશે (❌ બટનથી close કરો)
+
+---
+
+## 🎓 Viva Ready Answer (એક સાથે બોલી શકાય એવું)
+> “આ પ્રોજેક્ટમાં Excel ડેટા નો ઉપયોગ કરીને Logistic Regression દ્વારા Power Cut થવાની શક્યતા ની આગાહી કરવામાં આવે છે. Area, Timeslot, Load Level, Maintenance, Temperature અને Past Outages ને input તરીકે લેવામાં આવે છે. Output તરીકે Probability મળે છે અને Graph દ્વારા Low અને High Risk દર્શાવવામાં આવે છે.”
+
+---
+
+## ✅ Conclusion
+આ Power Cut Prediction System:
+- Real-life problem પર આધારિત છે  
+- Diploma level માટે સરળ છે  
+- Machine Learning નો practical ઉપયોગ દર્શાવે છે  
+
+આ પ્રોજેક્ટ **Submission અને Viva માટે સંપૂર્ણ તૈયાર** છે.
+
+---
+
+## 📌 Author
+**Gajjar Ansh**  
+Diploma Engineering – Computer / IT  
